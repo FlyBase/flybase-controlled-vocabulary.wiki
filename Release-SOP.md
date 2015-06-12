@@ -18,7 +18,7 @@ Prior to making a release:
 3. Fix __all__ problems listed in chado\_load\_checks\_out.txt
 4. Check the -simple.obo for changes to the ontology since the last update using Emacs (Tools>Compare>Two files) 
    Compare to the current one in trunk/fbcv-simple.obo, going through every change.
-5. [Spell check](spell_check)
+5. [Spell check](https://github.com/mmc46/flybase-controlled-vocabulary/wiki/Spell-check)
 6. Manually edit the OBO file to update the header:
      i. data-version should be changed to the current date as YYYY-MM-DD.  If there are 2 releases in a day, append an 'a' to this, a 'b' if there are 3 etc.
      ii. Update the remark text to include the data-versions and date-stamps of external ontologies whose terms have been imported.
