@@ -22,16 +22,6 @@ Arguably the most important of the component ontologies is the Drosophila Phenot
 
  1. _Osumi-Sutherland D., Marygold S. J., Millburn G. H., McQuilton P. A., Ponting. L., Stefancsik R., Falls K., Brown N. H., Gkoutos G. V._ (2013) The Drosophila phenotype ontology. [Journal of Biomedical Semantics __4__(30).](http://dx.doi.org/10.1186/2041-1480-4-30)
 
-## Table of contents
-
-* [Repository guide](repo_guide)
-* [Jenkins build docs](FBcv_Jenkins)
-* FBcv editors manual
-    * [Moving between OBO and OWL](FBcv_ed_man_OBO2OWL)
-    * [Editing the DPO](DPO_editor_manual)
-    * [Editing FBcv apart from the DPO](Misc_FBcv_editor_manual)
-* [DPO Chado query guide](chado_query_guide)
-* [Release SOP](release_SOP)
 
 ## Funding
 
