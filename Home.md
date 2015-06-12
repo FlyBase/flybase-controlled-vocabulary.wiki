@@ -1,4 +1,4 @@
-# Welcome to the FlyBase miscellaneous ontologies wiki
+### Welcome to the FlyBase miscellaneous ontologies wiki
 
 This repository is a home for the development and release of a number of controlled vocabularies and ontologies developed and used by FlyBase, including the Drosophila phenotype ontology.
 
