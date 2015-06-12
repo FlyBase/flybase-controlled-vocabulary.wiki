@@ -6,7 +6,7 @@ __fbcv\_tools/__  # fbcv specific scripts
 __src/__
 __releases/__
 
-The structure below src and releases is essentially identical to that for [the Drosophila anatomy and development repo (fbbtdv)](https://sourceforge.net/p/fbbtdv/wiki/), so the [guide for this repository](https://sourceforge.net/p/fbbtdv/wiki/repository_guide/) is mostly applicable here.
+The structure below src and releases is essentially identical to that for [the Drosophila anatomy and development repo (fbbtdv)](https://github.com/mmc46/drosophila-anatomy-developmental-ontology), so the [guide for this repository](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Repository-guide) is mostly applicable here.
 
 The fbcv release process is rather more involved, as it requires knitting together elements in OBO and OWL. Currently  src/trunk/ontologies contains:
 
