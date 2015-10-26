@@ -1,7 +1,5 @@
-There are 3 jobs running on [Jenkins](https://heidi.gen.cam.ac.uk:8443/):
+There are 2 jobs running on [Jenkins](https://heidi.gen.cam.ac.uk:8443/):
 
-[Building fbcv](https://heidi.gen.cam.ac.uk:8443/job/FBcv_SF/)
+[Building fbcv, including dpo](https://heidi.gen.cam.ac.uk:8443/view/GitHub/job/FBcv_GH/)
 
-[Building dpo](https://heidi.gen.cam.ac.uk:8443/job/dpo/)
-
-[Updating GO](https://heidi.gen.cam.ac.uk:8443/job/FBcv_SF_update_GO/)
+[Updating GO](https://heidi.gen.cam.ac.uk:8443/view/GitHub/job/FBcv_GH_GO_update/)
