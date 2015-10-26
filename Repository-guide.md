@@ -1,7 +1,7 @@
 
 The repository top level looks like this:
 
-__external\_tools/__    # automatically updates from [fbbtdv/tools](https://sourceforge.net/p/fbbtdv/wiki/repository_guide/#general-code) -  not visible on fbcv SF site.
+__external\_tools/__    # same as [fbbtdv/tools](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/tree/master/tools)
 __fbcv\_tools/__  # fbcv specific scripts
 __src/__
 __releases/__
