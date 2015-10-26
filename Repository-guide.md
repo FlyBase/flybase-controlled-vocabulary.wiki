@@ -2,8 +2,11 @@
 The repository top level looks like this:
 
 __external\_tools/__    # same as [fbbtdv/tools](https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/tree/master/tools)
+
 __fbcv\_tools/__  # fbcv specific scripts
+
 __src/__
+
 __releases/__
 
 The structure below src and releases is essentially identical to that for [the Drosophila anatomy and development repo (fbbtdv)](https://github.com/mmc46/drosophila-anatomy-developmental-ontology), so the [guide for this repository](https://github.com/mmc46/drosophila-anatomy-developmental-ontology/wiki/Repository-guide) is mostly applicable here.
