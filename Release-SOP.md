@@ -3,7 +3,7 @@ Releases take advantage of the [Flybase Ontologies Jenkins server](https://heidi
 
 ## Preparing for a release
 
-Note - releases are always made from the trunk and use the relevant Jenkins job (fbcv\_Jenkins\_trunk).
+Note - releases are always made from the trunk and use the relevant Jenkins job (Project FBcv_GH).
 
 There are two separate -edit files which make up FBcv: dpo-edit.owl and fbcv-edit.obo.
 
@@ -28,18 +28,9 @@ Prior to making a release:
   
 __Note - running this requires ssh access to Jenkins CI server.__
 
-Checkout or update the repo:
+[Clone or or pull the repository](https://help.github.com/articles/cloning-a-repository/), naming it **fbcv** (naming the repo fbcv is critical here!):
 
-svn checkout --username=blah svn+ssh://djs93@svn.code.sf.net/p/fbcv/code-0/ fbcv
-
-
-Notes:
-
- 1. naming the repo fbcv is critical here!
- 2. At the time of writing, it was important to use the svn protocol for checkout as a sourceforge bug was intermittently screwing up combined commit of large numbers of files when using https.
- 
-
-Navigate to folder 
+Navigate to folder fbcv 
 
 and run 
 
@@ -47,7 +38,7 @@ and run
     
 fbcv is the ontology name; $FBCV\_OORT is the path to the oort directory in the _workspace_ of the  FBbt\_SF\_trunk build on Jenkins.  (These should be stored as environmental variables in the account on the Jenkins server used for running releases.
 
-If everything has run without warnings, run an svn commit manually.
+If everything has run without warnings, git add and commit the generated files manually.
 
 That's it!  
 
